@@ -1,0 +1,89 @@
+
+<--- Last few GCs --->
+
+[11944:0000026DD25C7000]     7383 ms: Scavenge 43.9 (61.2) -> 37.6 (98.5) MB, pooled: 0 MB, 14.71 / 0.00 ms  (average mu = 0.997, current mu = 0.997) allocation failure; 
+[11944:0000026DD25C7000]     7739 ms: Mark-Compact 41.7 (98.8) -> 36.3 (103.5) MB, pooled: 0 MB, 20.26 / 0.58 ms  (+ 0.2 ms in 3 steps since start of marking, biggest step 0.1 ms, walltime since start of marking 54 ms) (average mu = 0.996, current mu = 0.
+
+<--- Last few GCs --->
+
+[11944:0000026DD25C7000]     7383 ms: Scavenge 43.9 (61.2) -> 37.6 (98.5) MB, pooled: 0 MB, 14.71 / 0.00 ms  (average mu = 0.997, current mu = 0.997) allocation failure; 
+[11944:0000026DD25C7000]     7739 ms: Mark-Compact 41.7 (98.8) -> 36.3 (103.5) MB, pooled: 0 MB, 20.26 / 0.58 ms  (+ 0.2 ms in 3 steps since start of marking, biggest step 0.1 ms, walltime since start of marking 54 ms) (average mu = 0.996, current mu = 0.
+
+<--- Last few GCs --->
+
+[11944:0000026DD25C7000]     7383 ms: Scavenge 43.9 (61.2) -> 37.6 (98.5) MB, pooled: 0 MB, 14.71 / 0.00 ms  (average mu = 0.997, current mu = 0.997) allocation failure; 
+[11944:0000026DD25C7000]     7739 ms: Mark-Compact 41.7 (98.8) -> 36.3 (103.5) MB, pooled: 0 MB, 20.26 / 0.58 ms  (+ 0.2 ms in 3 steps since start of marking, biggest step 0.1 ms, walltime since start of marking 54 ms) (average mu = 0.996, current mu = 0.
+
+<--- Last few GCs --->
+
+[11944:0000026DD25C7000]     7383 ms: Scavenge 43.9 (61.2) -> 37.6 (98.5) MB, pooled: 0 MB, 14.71 / 0.00 ms  (average mu = 0.997, current mu = 0.997) allocation failure; 
+[11944:0000026DD25C7000]     7739 ms: Mark-Compact 41.7 (98.8) -> 36.3 (103.5) MB, pooled: 0 MB, 20.26 / 0.58 ms  (+ 0.2 ms in 3 steps since start of marking, biggest step 0.1 ms, walltime since start of marking 54 ms) (average mu = 0.996, current mu = 0.
+
+<--- Last few GCs --->
+
+[11944:0000026DD25C7000]     7383 ms: Scavenge 43.9 (61.2) -> 37.6 (98.5) MB, pooled: 0 MB, 14.71 / 0.00 ms  (average mu = 0.997, current mu = 0.997) allocation failure; 
+[11944:0000026DD25C7000]     7739 ms: Mark-Compact 41.7 (98.8) -> 36.3 (103.5) MB, pooled: 0 MB, 20.26 / 0.58 ms  (+ 0.2 ms in 3 steps since start of marking, biggest step 0.1 ms, walltime since start of marking 54 ms) (average mu = 0.996, current mu = 0.
+FATAL ERROR: MarkCompactCollector: young object promotion failed Allocation failed - JavaScript heap out of memory
+FATAL ERROR: MarkCompactCollector: young object promotion failed Allocation failed - JavaScript heap out of memory
+----- Native stack trace -----
+
+FATAL ERROR: MarkCompactCollector: young object promotion failed Allocation failed - JavaScript heap out of memory
+----- Native stack trace -----
+
+----- Native stack trace -----
+
+FATAL ERROR: MarkCompactCollector: young object promotion failed Allocation failed - JavaScript heap out of memory
+----- Native stack trace -----
+
+FATAL ERROR: MarkCompactCollector: young object promotion failed Allocation failed - JavaScript heap out of memory
+----- Native stack trace -----
+
+ 1: 00007FF7819B90C6 
+ 2: 00007FF7819B9604 
+ 3: 00007FF7805C3617 
+ 1: 00007FF7819B90C6 
+ 1: 00007FF7819B90C6 
+ 1: 00007FF7819B90C6 
+ 4: 00007FF7803C3E57 
+ 5: 00007FF7803A354E 
+ 6: 00007FF780398C0D 
+ 7: 00007FF7803988BC 
+ 2: 00007FF7819B9604 
+ 3: 00007FF7805C3617 
+ 2: 00007FF7819B9604 
+ 3: 00007FF7805C3617 
+ 2: 00007FF7819B9604 
+ 3: 00007FF7805C3617 
+ 4: 00007FF7803C3E57 
+ 4: 00007FF7803C3E57 
+ 4: 00007FF7803C3E57 
+ 8: 00007FF780398501 
+ 9: 00007FF7803AA9F8 
+ 5: 00007FF7803A354E 
+ 5: 00007FF7803A354E 
+ 5: 00007FF7803A354E 
+ 6: 00007FF780398C0D 
+ 6: 00007FF780398C0D 
+ 6: 00007FF780398C0D 
+ 7: 00007FF7803988BC 
+ 7: 00007FF7803988BC 
+ 7: 00007FF7803988BC 
+10: 00007FF780DC2CEF 
+ 8: 00007FF780398501 
+ 8: 00007FF780398501 
+ 9: 00007FF7803AA7E8 
+11: 00007FF7818F9BDB 
+12: 00007FF780618A26 
+ 8: 00007FF780398501 
+ 9: 00007FF7803AA9F8 
+10: 00007FF780DC2CEF 
+13: 00007FF781CFF483 
+14: 00007FFA7DF97374 
+ 9: 00007FF7803AA9F8 
+11: 00007FF7818F9BDB 
+10: 00007FF780DC249D 
+15: 00007FFA7E41CC91 
+10: 00007FF780DC2CEF 
+11: 00007FF7818F9BDB 
+11: 00007FF780DC2942 
+12: 00007FF78039B544 
