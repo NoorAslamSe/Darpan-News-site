@@ -514,7 +514,7 @@ export function HomePage() {
               )}
             </div>
             <div className="vc_col-sm-4 vc_custom_1568724713709 latest-sidebar">
-              <CategoriesWidget items={homeCategories} title="Categorías" />
+              <CategoriesWidget items={homeCategories} />
             </div>
           </div>
         </div>

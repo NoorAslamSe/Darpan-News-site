@@ -15,6 +15,9 @@ export const metadata: Metadata = {
     description: "Las noticias más relevantes, con contexto y rigor periodístico.",
     type: "website",
   },
+  icons:{
+    icon: "/favicon.png",
+  },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
